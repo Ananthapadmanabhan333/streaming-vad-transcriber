@@ -4,6 +4,9 @@ streaming-vad-transcriber: Real-time streaming Voice Activity Detection & Endpoi
 
 from .types import AudioState, EndpointTrigger, AudioChunk, AcousticFeatures, VADDecision, SpeechSegment
 from .config import VADConfig
+from .features import AcousticFeatureExtractor
+from .ring_buffer import AudioRingBuffer
+from .vad_engine import StreamingVADEngine
 
 __version__ = "0.1.0"
 __all__ = [
@@ -14,4 +17,7 @@ __all__ = [
     "VADDecision",
     "SpeechSegment",
     "VADConfig",
+    "AcousticFeatureExtractor",
+    "AudioRingBuffer",
+    "StreamingVADEngine",
 ]
